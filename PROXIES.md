@@ -1,6 +1,6 @@
 # پروکسی‌های تلگرام
 
-آخرین آپدیت: 2026-11-29 01:48 UTC
+آخرین آپدیت: 2026-11-29 11:21 UTC
 
 روی هر لینک بزن؛ تلگرام خودش می‌پرسه بخوای وصل بشی یا نه.
 
@@ -72,9 +72,10 @@
 66. [s3.server-space52.info:2020](https://t.me/proxy?server=s3.server-space52.info&port=2020&secret=00000000000000000000000000000000)
 67. [server63.server-space52.info:2020](https://t.me/proxy?server=server63.server-space52.info&port=2020&secret=00000000000000000000000000000000)
 68. [server93.server-space52.info:2020](https://t.me/proxy?server=server93.server-space52.info&port=2020&secret=00000000000000000000000000000000)
-69. [ir-ir.mhanna.info:3443](https://t.me/proxy?server=ir-ir.mhanna.info&port=3443&secret=104462821249bd7ac519130220c8dd09)
-70. [se.ionox.co.uk:8880](https://t.me/proxy?server=se.ionox.co.uk&port=8880&secret=79e344818749bd7ac519130220c25d09)
-71. [winter.lavazem2.co.uk:2053](https://t.me/proxy?server=winter.lavazem2.co.uk&port=2053&secret=79e344818749bd7ac519130220c25d09)
-72. [oooptimop.info:8443](https://t.me/proxy?server=oooptimop.info&port=8443&secret=79e344818749bd7ac519130220c25d09)
-73. [85.133.200.50:8880](https://t.me/proxy?server=85.133.200.50&port=8880&secret=dd1603010200010001fc030386e24c3add)
-74. [iro.varfootball2.co.uk:2053](https://t.me/proxy?server=iro.varfootball2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ)
+69. [haf.torob.ir.solzairanbad.ir:8880](https://t.me/proxy?server=haf.torob.ir.solzairanbad.ir&port=8880&secret=79e344818749bd7ac519130220c25d09)
+70. [ir-ir.mhanna.info:3443](https://t.me/proxy?server=ir-ir.mhanna.info&port=3443&secret=104462821249bd7ac519130220c8dd09)
+71. [se.ionox.co.uk:8880](https://t.me/proxy?server=se.ionox.co.uk&port=8880&secret=79e344818749bd7ac519130220c25d09)
+72. [winter.lavazem2.co.uk:2053](https://t.me/proxy?server=winter.lavazem2.co.uk&port=2053&secret=79e344818749bd7ac519130220c25d09)
+73. [oooptimop.info:8443](https://t.me/proxy?server=oooptimop.info&port=8443&secret=79e344818749bd7ac519130220c25d09)
+74. [85.133.200.50:8880](https://t.me/proxy?server=85.133.200.50&port=8880&secret=dd1603010200010001fc030386e24c3add)
+75. [iro.varfootball2.co.uk:2053](https://t.me/proxy?server=iro.varfootball2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ)
