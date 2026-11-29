@@ -1,3 +1,3 @@
-2026-11-29 11:21 UTC
-configs=371
-proxies=75
+2026-11-29 19:49 UTC
+configs=344
+proxies=80
