@@ -1,6 +1,6 @@
 # پروکسی‌های تلگرام
 
-آخرین آپدیت: 2026-12-04 14:11 UTC
+آخرین آپدیت: 2026-12-04 22:16 UTC
 
 روی هر لینک بزن؛ تلگرام خودش می‌پرسه بخوای وصل بشی یا نه.
 
@@ -72,12 +72,11 @@
 66. [37.114.37.93:443](https://t.me/proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d)
 67. [bo0ji.co.uk:443](https://t.me/proxy?server=bo0ji.co.uk&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b)
 68. [james.mipysq.ir:8443](https://t.me/proxy?server=james.mipysq.ir&port=8443&secret=1603010200010001fc030386e24c3add)
-69. [developer.mipysq.ir:8443](https://t.me/proxy?server=developer.mipysq.ir&port=8443&secret=1603010200010001fc030386e24c3add)
-70. [65.109.244.5:8443](https://t.me/proxy?server=65.109.244.5&port=8443&secret=dd104462821249bd7ac519130220c25d09)
-71. [5.222.20.144:8443](https://t.me/proxy?server=5.222.20.144&port=8443&secret=dd104462821249bd7ac519130220c25d09)
-72. [112u.masi.ir.he6fhd.ru:8443](https://t.me/proxy?server=112u.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09)
-73. [5.222.20.186:8443](https://t.me/proxy?server=5.222.20.186&port=8443&secret=dd104462821249bd7ac519130220c25d09)
-74. [for.you.goooalir.co.uk:8443](https://t.me/proxy?server=for.you.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09)
-75. [mogokoko.mazhol.info:6600](https://t.me/proxy?server=mogokoko.mazhol.info&port=6600&secret=d88db99ee3721f0fcb40a4ff63b5cd28)
-76. [proxy.foriran.co.uk:8443](https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09)
-77. [91.234.147.30:443](https://t.me/proxy?server=91.234.147.30&port=443&secret=00000000000000000000000000000000)
+69. [65.109.244.5:8443](https://t.me/proxy?server=65.109.244.5&port=8443&secret=dd104462821249bd7ac519130220c25d09)
+70. [5.222.20.144:8443](https://t.me/proxy?server=5.222.20.144&port=8443&secret=dd104462821249bd7ac519130220c25d09)
+71. [112u.masi.ir.he6fhd.ru:8443](https://t.me/proxy?server=112u.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09)
+72. [5.222.20.186:8443](https://t.me/proxy?server=5.222.20.186&port=8443&secret=dd104462821249bd7ac519130220c25d09)
+73. [for.you.goooalir.co.uk:8443](https://t.me/proxy?server=for.you.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09)
+74. [mogokoko.mazhol.info:6600](https://t.me/proxy?server=mogokoko.mazhol.info&port=6600&secret=d88db99ee3721f0fcb40a4ff63b5cd28)
+75. [proxy.foriran.co.uk:8443](https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09)
+76. [91.234.147.30:443](https://t.me/proxy?server=91.234.147.30&port=443&secret=00000000000000000000000000000000)
