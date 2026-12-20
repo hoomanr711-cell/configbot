@@ -22,6 +22,7 @@ https://t.me/proxy?server=87.248.144.188&port=2096&secret=79e344818749bd7ac51913
 https://t.me/proxy?server=87.248.144.92&port=2053&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=https.www.tecnoligy.info&port=44300&secret=88e462779949db7ec888130660c40c77
 https://t.me/proxy?server=server63.esantion.info&port=2020&secret=00000000000000000000000000000000
+https://t.me/proxy?server=oak.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b2e636f7276656c6c616e652e636f6d
 https://t.me/proxy?server=3fjs5.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=103.242.2.210&port=5071&secret=a5bd2c9d402e9ea748ee49c112d6080a
 https://t.me/proxy?server=85.133.196.70&port=8443&secret=104462821249bd7ac519130220c25d09
