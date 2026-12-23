@@ -32,7 +32,6 @@ https://t.me/proxy?server=62.60.223.45&port=8080&secret=104462821249bd7ac5191302
 https://t.me/proxy?server=65.109.106.179&port=443&secret=dd79e7010200010007f0030386e24c3add
 https://t.me/proxy?server=85.133.199.192&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=8.89-bar.ir&port=8443&secret=104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=45.39.12.171&port=443&secret=ee8c50b3fdd53e2b51a59c5fb4c74419f47777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=194.29.79.25&port=8443&secret=dde7101eab1364a6c47d696a7c6f9c08d6
 https://t.me/proxy?server=85.133.196.70&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=3fjs5.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -62,3 +61,4 @@ https://t.me/proxy?server=103.242.2.210&port=5071&secret=a5bd2c9d402e9ea748ee49c
 https://t.me/proxy?server=87.248.144.81&port=2083&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=vasle.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=ir-online.strangled.net&port=443&secret=eeb5632584b493d5859980efc04866e7b469722d6f6e6c696e652e737472616e676c65642e6e6574
+https://t.me/proxy?server=karen.mrdatac.ir&port=443&secret=88e462779949db7ec888130660c40c77
