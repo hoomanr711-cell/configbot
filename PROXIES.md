@@ -1,6 +1,6 @@
 # پروکسی‌های تلگرام
 
-آخرین آپدیت: 2026-12-24 01:03 UTC
+آخرین آپدیت: 2026-12-24 09:44 UTC
 
 روی هر لینک بزن؛ تلگرام خودش می‌پرسه بخوای وصل بشی یا نه.
 
@@ -73,5 +73,6 @@
 67. [62.60.223.30:8080](https://t.me/proxy?server=62.60.223.30&port=8080&secret=104462821249bd7ac519130220c25d09)
 68. [vasle.goooalir.co.uk:8443](https://t.me/proxy?server=vasle.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09)
 69. [ir-online.strangled.net:443](https://t.me/proxy?server=ir-online.strangled.net&port=443&secret=eeb5632584b493d5859980efc04866e7b469722d6f6e6c696e652e737472616e676c65642e6e6574)
-70. [apple.brenktech.com:8443](https://t.me/proxy?server=apple.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006170706c652e6272656e6b746563682e636f6d)
-71. [62.60.184.14:8880](https://t.me/proxy?server=62.60.184.14&port=8880&secret=104462821249bd7ac519130220c25d09)
+70. [karen.mrdatac.ir:443](https://t.me/proxy?server=karen.mrdatac.ir&port=443&secret=88e462779949db7ec888130660c40c77)
+71. [apple.brenktech.com:8443](https://t.me/proxy?server=apple.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006170706c652e6272656e6b746563682e636f6d)
+72. [62.60.184.14:8880](https://t.me/proxy?server=62.60.184.14&port=8880&secret=104462821249bd7ac519130220c25d09)
