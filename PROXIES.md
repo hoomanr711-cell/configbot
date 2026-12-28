@@ -1,6 +1,6 @@
 # پروکسی‌های تلگرام
 
-آخرین آپدیت: 2026-12-28 00:29 UTC
+آخرین آپدیت: 2026-12-28 10:43 UTC
 
 روی هر لینک بزن؛ تلگرام خودش می‌پرسه بخوای وصل بشی یا نه.
 
@@ -69,17 +69,18 @@
 63. [236f1.mmd1.meli-n12.info:8443](https://t.me/proxy?server=236f1.mmd1.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09)
 64. [server2.esantion.info:443](https://t.me/proxy?server=server2.esantion.info&port=443&secret=00000000000000000000000000000000)
 65. [85.133.196.65:8443](https://t.me/proxy?server=85.133.196.65&port=8443&secret=104462821249bd7ac519130220c25d09)
-66. [myweb.mangom-kangom.info:443](https://t.me/proxy?server=myweb.mangom-kangom.info&port=443&secret=79e344818749bd7ac519130220c25d09)
-67. [21.mmd1.meli-n12.info:8443](https://t.me/proxy?server=21.mmd1.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09)
-68. [87.248.144.191:2096](https://t.me/proxy?server=87.248.144.191&port=2096&secret=79e344818749bd7ac519130220c25d09)
-69. [ir-www.webmastering.info:5500](https://t.me/proxy?server=ir-www.webmastering.info&port=5500&secret=88e462779949db7ec888130660c40c77)
-70. [j4y7nf.ir.meli-n13.info:8443](https://t.me/proxy?server=j4y7nf.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09)
-71. [parts.kemerovo.online:443](https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c)
-72. [62.60.184.116:2096](https://t.me/proxy?server=62.60.184.116&port=2096&secret=79e344818749bd7ac519130220c25d09)
-73. [87.248.144.40:2096](https://t.me/proxy?server=87.248.144.40&port=2096&secret=79e344818749bd7ac519130220c25d09)
-74. [62.60.223.65:8080](https://t.me/proxy?server=62.60.223.65&port=8080&secret=104462821249bd7ac519130220c25d09)
-75. [62.60.184.21:8880](https://t.me/proxy?server=62.60.184.21&port=8880&secret=104462821249bd7ac519130220c25d09)
-76. [62.60.184.76:8880](https://t.me/proxy?server=62.60.184.76&port=8880&secret=104462821249bd7ac519130220c25d09)
-77. [65.109.106.179:443](https://t.me/proxy?server=65.109.106.179&port=443&secret=dd79e7010200010007f0030386e24c3add)
-78. [85.133.199.192:8443](https://t.me/proxy?server=85.133.199.192&port=8443&secret=104462821249bd7ac519130220c25d09)
-79. [8.89-bar.ir:8443](https://t.me/proxy?server=8.89-bar.ir&port=8443&secret=104462821249bd7ac519130220c25d09)
+66. [91.107.130.215:443](https://t.me/proxy?server=91.107.130.215&port=443&secret=eee3392db8a0fd2fe0b5ffac1bcfc15ca06662692d70616e656c2e636c6f636c6f75642e6376)
+67. [myweb.mangom-kangom.info:443](https://t.me/proxy?server=myweb.mangom-kangom.info&port=443&secret=79e344818749bd7ac519130220c25d09)
+68. [21.mmd1.meli-n12.info:8443](https://t.me/proxy?server=21.mmd1.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09)
+69. [87.248.144.191:2096](https://t.me/proxy?server=87.248.144.191&port=2096&secret=79e344818749bd7ac519130220c25d09)
+70. [ir-www.webmastering.info:5500](https://t.me/proxy?server=ir-www.webmastering.info&port=5500&secret=88e462779949db7ec888130660c40c77)
+71. [j4y7nf.ir.meli-n13.info:8443](https://t.me/proxy?server=j4y7nf.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09)
+72. [parts.kemerovo.online:443](https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c)
+73. [62.60.184.116:2096](https://t.me/proxy?server=62.60.184.116&port=2096&secret=79e344818749bd7ac519130220c25d09)
+74. [87.248.144.40:2096](https://t.me/proxy?server=87.248.144.40&port=2096&secret=79e344818749bd7ac519130220c25d09)
+75. [62.60.223.65:8080](https://t.me/proxy?server=62.60.223.65&port=8080&secret=104462821249bd7ac519130220c25d09)
+76. [62.60.184.21:8880](https://t.me/proxy?server=62.60.184.21&port=8880&secret=104462821249bd7ac519130220c25d09)
+77. [62.60.184.76:8880](https://t.me/proxy?server=62.60.184.76&port=8880&secret=104462821249bd7ac519130220c25d09)
+78. [65.109.106.179:443](https://t.me/proxy?server=65.109.106.179&port=443&secret=dd79e7010200010007f0030386e24c3add)
+79. [85.133.199.192:8443](https://t.me/proxy?server=85.133.199.192&port=8443&secret=104462821249bd7ac519130220c25d09)
+80. [8.89-bar.ir:8443](https://t.me/proxy?server=8.89-bar.ir&port=8443&secret=104462821249bd7ac519130220c25d09)
