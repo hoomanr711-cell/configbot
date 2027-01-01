@@ -29,7 +29,6 @@ https://t.me/proxy?server=85.133.196.185&port=8443&secret=104462821249bd7ac51913
 https://t.me/proxy?server=87.248.144.94&port=8880&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=94.184.39.171&port=443&secret=ee7408c92868aeb9bade55767c03c2b8aa76616e2e6e616a76612e636f6d
 https://t.me/proxy?server=web.my-miner.info&port=8443&secret=104462821249bd7ac519130220c8dd09
-https://t.me/proxy?server=89.167.105.137&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=62.60.184.116&port=2096&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=62.60.184.157&port=2053&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=62.60.184.230&port=2096&secret=79e344818749bd7ac519130220c25d09
